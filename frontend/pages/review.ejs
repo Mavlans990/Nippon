@@ -1,0 +1,59 @@
+<main class="container">
+  <section id="reviewList">
+    <div class="flex justify-between items-center flex-wrap gap-3 mt-1.5 mb-1.5">
+      <div>
+        <h1 class="text-[34px] m-0 mb-1">Latihan Ulang</h1>
+        <p class="text-nippon-muted m-0 text-sm">Kana yang masih sering salah — latih lagi sampai menempel.</p>
+      </div>
+      <div class="text-right">
+        <button class="btn btn-primary" id="startBtn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg>
+          Mulai Sesi Latihan
+        </button>
+        <p class="text-[13px] text-nippon-muted mt-1.5 mb-0">Maksimal 10 kana per sesi</p>
+      </div>
+    </div>
+
+    <div id="weakList" class="mt-5"></div>
+
+    <div class="card info-bar">
+      <span class="w-[18px] h-[18px] rounded-full border-2 border-nippon-green text-nippon-green text-[11px] inline-flex items-center justify-center shrink-0">i</span>
+      <span>Kana keluar dari daftar ini kalau akurasinya sudah ≥ 75%.</span>
+    </div>
+  </section>
+
+  <section id="reviewQuiz" class="center-col" hidden>
+    <div id="reviewQuizMount"></div>
+  </section>
+
+  <section id="reviewResult" class="center-col" hidden>
+    <section class="card card-pad py-[30px] px-6 text-center">
+      <div class="result-ring">
+        <svg width="150" height="150" viewBox="0 0 150 150">
+          <circle cx="75" cy="75" r="62" fill="none" stroke="#262626" stroke-width="12"/>
+          <circle id="ringValue" cx="75" cy="75" r="62" fill="none" stroke="#10B981" stroke-width="12"
+            stroke-linecap="round" stroke-dasharray="389.5" stroke-dashoffset="389.5"/>
+        </svg>
+        <div class="result-num"><span class="n" id="resultScore">0</span><span class="l">Nilai</span></div>
+      </div>
+      <h2 class="text-2xl mt-4 mb-1.5" id="resultTitle">Sesi selesai</h2>
+      <p class="text-[13px] text-nippon-muted m-0" id="resultNote"></p>
+    </section>
+
+    <div class="result-grid">
+      <div class="card result-stat ok">
+        <span class="pill green border-0 bg-nippon-green/20">✓</span>
+        <span>Benar: <span id="correctCount">0</span></span>
+      </div>
+      <div class="card result-stat bad">
+        <span class="pill red border-0 bg-nippon-red/20">✕</span>
+        <span>Salah: <span id="wrongCount">0</span></span>
+      </div>
+    </div>
+
+    <div class="flex gap-3 mt-4">
+      <button class="btn btn-primary flex-1" id="againBtn">Latihan Lagi</button>
+      <button class="btn btn-ghost flex-1" id="toListBtn">Lihat Daftar Kana Lemah</button>
+    </div>
+  </section>
+</main>

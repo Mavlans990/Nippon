@@ -1,0 +1,12 @@
+<header class="topbar">
+  <a class="logo" href="/dashboard">
+    <span class="logo-badge font-kana">あ</span>
+    <span>NIPPON</span>
+  </a>
+  <% if (locals.backHref) { %>
+    <a class="btn btn-ghost text-sm min-h-10 px-4 py-2" href="<%= locals.backHref %>" id="backBtnLink">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+      <span id="backLabel"><%= locals.backLabel || 'Kembali' %></span>
+    </a>
+  <% } %>
+</header>

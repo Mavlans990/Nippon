@@ -1,0 +1,24 @@
+@import "tailwindcss";
+@import "../public/css/layout.css" layer(components);
+@config "../tailwind.config.js";
+
+@source "../layouts/**/*.ejs";
+@source "../pages/**/*.ejs";
+@source "../public/js/**/*.js";
+
+@theme {
+  --color-nippon-bg: #000000;
+  --color-nippon-card: #111111;
+  --color-nippon-card-2: #1a1a1a;
+  --color-nippon-border: #262626;
+  --color-nippon-blue: #4865ff;
+  --color-nippon-green: #10B981;
+  --color-nippon-purple: #8B5CF6;
+  --color-nippon-red: #EF4444;
+  --color-nippon-muted: #a3a3a3;
+  --color-nippon-paper: #F8FAFC;
+  --color-nippon-ink: #0F172A;
+
+  --font-ui: "Poppins", "Zona Pro", "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  --font-kana: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+}

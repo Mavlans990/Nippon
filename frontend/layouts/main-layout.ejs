@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<%- include('partials/head', { title: locals.title }) %>
+</head>
+<body class="font-ui bg-nippon-bg text-white">
+<% if (!locals.hideTopbar) { %>
+  <%- include('partials/topbar', { backHref: locals.backHref, backLabel: locals.backLabel }) %>
+<% } %>
+
+<%- body %>
+
+<% if (locals.showBottomNav) { %>
+  <%- include('partials/bottom-nav') %>
+<% } %>
+<%- include('partials/scripts', { scripts: locals.scripts }) %>
+</body>
+</html>

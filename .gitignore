@@ -1,0 +1,10 @@
+# dependencies (root, backend, frontend)
+node_modules/
+
+# env
+.env
+backend/.env
+frontend/.env
+
+# data lokal & hasil build
+backend/data/db.json

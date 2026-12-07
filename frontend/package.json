@@ -1,0 +1,23 @@
+{
+  "name": "nippon-frontend",
+  "version": "1.1.0",
+  "description": "Nippon — frontend EJS (port 3000) + proxy /api ke backend 4000",
+  "main": "app.js",
+  "scripts": {
+    "dev": "node app.js",
+    "start": "node app.js",
+    "build:css": "tailwindcss -i ./src/input.css -o ./public/css/style.css --minify"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "ejs": "^3.1.10",
+    "express": "^4.19.2",
+    "express-ejs-layouts": "^2.5.1",
+    "http-proxy-middleware": "^2.0.6"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.11",
+    "tailwindcss": "^4.1.11"
+  },
+  "engines": { "node": ">=18" }
+}

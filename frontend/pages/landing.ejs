@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<%- include('../layouts/partials/head', { title: locals.title }) %>
+</head>
+<body class="font-ui bg-nippon-bg text-white">
+<%- include('../layouts/partials/topbar') %>
+
+<main class="container">
+  <section class="hero">
+    <div>
+      <h1>Belajar Bahasa<br>Jepang dari Nol</h1>
+      <p class="sub">Kuasai hiragana dan katakana selangkah demi selangkah<br>— dengarkan, tulis, dan ucapkan.</p>
+      <div class="flex flex-col items-start gap-2.5">
+        <button class="btn btn-primary w-[262px] min-h-[52px] text-[15.5px] whitespace-nowrap" id="loginBtn">
+          <svg width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#fff" d="M44 24c0-1.6-.1-2.8-.4-4H24v7.6h11.3c-.2 1.9-1.5 4.7-4.2 6.6l6.5 5C41.4 35.6 44 30.5 44 24z"/><path fill="#fff" opacity=".85" d="M24 45c5.8 0 10.6-1.9 14.1-5.2l-6.5-5c-1.8 1.2-4.2 2.1-7.6 2.1-5.8 0-10.7-3.8-12.5-9l-6.7 5.2C8.3 40.1 15.5 45 24 45z"/><path fill="#fff" opacity=".7" d="M11.5 27.9c-.5-1.4-.8-2.9-.8-4.4s.3-3 .8-4.4l-6.7-5.2C3.3 17 2.5 20.4 2.5 24s.8 7 2.3 10.1l6.7-5.2z"/><path fill="#fff" opacity=".9" d="M24 11.6c3.9 0 6.5 1.7 8 3.1l5.8-5.6C33.6 5.7 29.8 4 24 4 15.5 4 8.3 8.9 5.2 15.5l6.8 5.2c1.7-5.2 6.6-9.1 12-9.1z"/></svg>
+          Masuk dengan Google
+        </button>
+        <button class="btn btn-ghost hidden w-[262px] whitespace-nowrap" id="demoBtn">
+          <span>▶</span> Coba mode demo
+        </button>
+      </div>
+      <p class="note">Gratis untuk pemula • Lanjutkan progres belajarmu kapan saja</p>
+    </div>
+
+    <div class="card illus-card">
+      <div class="illus-head">
+        <span>Ilustrasi Huruf Jepang</span>
+        <span class="flex gap-2">
+          <span class="pill green">🔥 Streak 5 Hari</span>
+          <span class="pill blue">Nilai 92</span>
+        </span>
+      </div>
+      <div class="illus-grid">
+        <div class="illus-cell">
+          <div class="label">Hiragana</div>
+          <div class="big font-kana">あ</div>
+          <div class="romaji">a <span class="pill blue px-[7px] py-0.5">🔊</span></div>
+        </div>
+        <div class="illus-cell">
+          <div class="label">Katakana</div>
+          <div class="big font-kana">ア</div>
+          <div class="romaji">a <span class="pill purple px-[7px] py-0.5">🔊</span></div>
+        </div>
+      </div>
+      <div class="illus-row">
+        <div class="illus-mini"><div class="k font-kana">か</div><div class="r">ka</div></div>
+        <div class="illus-mini"><div class="k font-kana">さ</div><div class="r">sa</div></div>
+        <div class="illus-mini"><div class="k font-kana">た</div><div class="r">ta</div></div>
+        <div class="illus-mini"><div class="k font-kana">な</div><div class="r">na</div></div>
+        <div class="illus-mini hot"><div class="k font-kana">っ</div><div class="r">tsu</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="feature-grid" id="fitur">
+    <article class="card feature">
+      <div class="icon bg-nippon-blue/15 text-[#9db0ff]">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
+      </div>
+      <h3>Belajar Bertahap</h3>
+      <p>Dari baris kana pertama sampai mahir.</p>
+    </article>
+    <article class="card feature">
+      <div class="icon bg-nippon-purple/15 text-[#c4b5fd]">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+      </div>
+      <h3>Tulis &amp; Ucapkan</h3>
+      <p>Latihan tulis di canvas dan jawab pakai suara.</p>
+    </article>
+    <article class="card feature">
+      <div class="icon bg-nippon-green/15 text-[#6ee7b7]">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 7-7"/><path d="M14 8h7v7"/></svg>
+      </div>
+      <h3>Progres Terlacak</h3>
+      <p>Nilai, streak, dan kana lemah.</p>
+    </article>
+  </section>
+</main>
+
+<footer class="footer" id="aksara">
+  <span>Nippon — Latihan Hiragana &amp; Katakana</span>
+  <span>Mulai dari baris あ (a-i-u-e-o)</span>
+</footer>
+
+<%- include('../layouts/partials/scripts', { scripts: ['/public/js/core/api.js', '/public/js/core/auth.js', '/public/js/pages/landing.js'] }) %>
+</body>
+</html>
