@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "node app.js",
     "start": "node app.js",
-    "build:css": "tailwindcss -i ./src/input.css -o ./public/css/style.css --minify"
+    "build:css": "node ./node_modules/@tailwindcss/cli/dist/index.mjs -i ./src/input.css -o ./public/css/style.css",
+    "watch:css": "node ./node_modules/@tailwindcss/cli/dist/index.mjs -i ./src/input.css -o ./public/css/style.css --watch"
   },
   "dependencies": {
     "dotenv": "^16.4.5",
@@ -16,8 +17,8 @@
     "http-proxy-middleware": "^2.0.6"
   },
   "devDependencies": {
-    "@tailwindcss/cli": "^4.1.11",
-    "tailwindcss": "^4.1.11"
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
   },
   "engines": { "node": ">=18" }
 }

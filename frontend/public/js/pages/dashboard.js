@@ -46,7 +46,8 @@
 
     // Hiragana
     const hira = data.scripts.hiragana;
-    setText('hiraPct', Math.round(hira.percentage) + '%');
+    // setText('hiraPct', Math.round(hira.percentage) + '%');
+    setText('hiraPct', 'Terbuka');
     setText('hiraPct2', Math.round(hira.percentage) + '%');
     setWidth('hiraBar', hira.percentage);
 

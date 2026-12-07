@@ -1,11 +1,11 @@
 <main class="container">
   <section id="reviewList">
     <div class="flex justify-between items-center flex-wrap gap-3 mt-1.5 mb-1.5">
-      <div>
+      <div class="animate-slide-in-up">
         <h1 class="text-[34px] m-0 mb-1">Latihan Ulang</h1>
         <p class="text-nippon-muted m-0 text-sm">Kana yang masih sering salah — latih lagi sampai menempel.</p>
       </div>
-      <div class="text-right">
+      <div class="text-right animate-slide-in-up">
         <button class="btn btn-primary" id="startBtn">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg>
           Mulai Sesi Latihan
@@ -14,15 +14,15 @@
       </div>
     </div>
 
-    <div id="weakList" class="mt-5"></div>
+    <div id="weakList" class="mt-5 animate-slide-in-up animate-delay-150"></div>
 
-    <div class="card info-bar">
+    <div class="card info-bar mt-5 animate-slide-in-up animate-delay-200">
       <span class="w-[18px] h-[18px] rounded-full border-2 border-nippon-green text-nippon-green text-[11px] inline-flex items-center justify-center shrink-0">i</span>
       <span>Kana keluar dari daftar ini kalau akurasinya sudah ≥ 75%.</span>
     </div>
   </section>
 
-  <section id="reviewQuiz" class="center-col" hidden>
+  <section id="reviewQuiz" class="center-col animate-slide-in-up" hidden>
     <div id="reviewQuizMount"></div>
   </section>
 

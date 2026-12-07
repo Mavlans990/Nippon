@@ -2,7 +2,7 @@
   <%- include('../layouts/partials/sidebar', { active: 'beranda' }) %>
 
   <main class="dash-main">
-    <section class="card card-pad p-[26px]">
+    <section class="card card-pad p-[26px] animate-slide-in-up">
       <h2 id="greeting">Selamat pagi!</h2>
       <p class="greet-sub">Siap melanjutkan latihan huruf Jepang hari ini?</p>
       <button class="btn btn-primary w-full justify-center min-h-[50px] text-[15px]" id="continueBtn">
@@ -11,7 +11,7 @@
       </button>
     </section>
 
-    <section class="card card-pad mt-4">
+    <section class="card card-pad mt-4 animate-slide-in-up animate-delay-150">
       <div class="flex justify-between items-center mb-3">
         <span class="flex items-center gap-2 font-extrabold text-[15px]">
           <span class="w-[30px] h-[30px] rounded-lg bg-nippon-green/15 text-[#6ee7b7] inline-flex items-center justify-center">
@@ -25,14 +25,14 @@
       <div class="progress green"><div id="overallBar" style="width:0%"></div></div>
     </section>
 
-    <div class="dash-cards">
+    <div class="dash-cards animate-slide-in-up animate-delay-200">
       <a class="card script-card" id="hiraCard" href="/rows?script=hiragana">
         <div class="flex justify-between items-center">
           <h3>Hiragana</h3>
-          <span class="pill blue" id="hiraPct">0%</span>
+          <span class="pill green" id="hiraPct">0%</span>
         </div>
         <p class="desc">Huruf dasar vokal &amp; konsonan</p>
-        <div class="script-preview font-kana">あ</div>
+        <div class="script-preview font-kana font-bold">あ</div>
         <div class="rowline">
           <span>Progres belajar</span>
           <span id="hiraPct2" class="font-bold text-white">0%</span>
@@ -46,8 +46,8 @@
           <span class="pill green" id="kataStatus">Terbuka</span>
         </div>
         <p class="desc">Huruf kata serapan</p>
-        <div class="script-preview font-kana">ア</div>
-        <p class="text-[13px] text-nippon-muted m-0" id="kataHint">Selesaikan dasar Hiragana untuk membuka</p>
+        <div class="script-preview font-kana font-bold">ア</div>
+        <!-- <p class="text-[13px] text-nippon-muted m-0" id="kataHint">Selesaikan dasar Hiragana untuk membuka</p> -->
         <div class="rowline mt-3">
           <span>Progres belajar</span>
           <span id="kataPct2" class="font-bold text-white">0%</span>
@@ -57,8 +57,8 @@
     </div>
   </main>
 
-  <aside class="grid gap-4 content-start">
-    <section class="card card-pad">
+  <aside class="grid gap-4 content-start ">
+    <section class="card card-pad animate-slide-in-up">
       <div class="flex justify-between items-center">
         <h3 class="m-0 text-base">Streak Harian</h3>
         <span class="w-[34px] h-[34px] rounded-[10px] bg-nippon-red/10 text-[#fca5a5] inline-flex items-center justify-center">
@@ -69,7 +69,7 @@
       <p class="text-[13px] text-nippon-muted m-0 leading-relaxed">Pertahankan latihan setiap hari agar ingatan kana tetap kuat.</p>
     </section>
 
-    <section class="card card-pad">
+    <section class="card card-pad animate-slide-in-up">
       <h3 class="m-0 mb-1.5 text-base">Statistik Ringkas</h3>
       <div class="stat-list">
         <div class="stat-row"><span>Total kana dikuasai</span><span class="v" id="statMastered">0</span></div>
